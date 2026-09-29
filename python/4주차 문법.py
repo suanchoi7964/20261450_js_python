@@ -11,4 +11,96 @@ print("%d / %d = %d" %(100, 200, 0.5))'''
 print("%5d" % 123)
 print("%05d" % 123)
 print("한 행입니다. \n또 한 행입니다.")'''
-print("    *    \n   ***   \n  *****  \n ******* \n*********\n ******* \n  *****  \n   ***   \n    *    ")
+'''print("    *    \n   ***   \n  *****  \n ******* \n*********\n ******* \n  *****  \n   ***   \n    *    ")'''
+'''a = 9
+b = 2
+print(a//b)
+print(a%b)
+print(a**b)
+
+a=9
+a += 3;print(a)
+a -= 3;print(a)
+a *= 3;print(a)
+a /= 3;print(a)
+a %= 3;print(a)
+a **= 3;print(a)
+print(a==b)
+print(a!=b)
+print(a>b)
+print(a<b)
+print(a>=b)
+print(a<=b)'''
+'''s1, s2, s3 = "100", "100.123", "999999999999999999999"
+print(int(s1) + 1, float(s2) + 1, int(s3) + 1)'''
+'''money, c500, c100, c50, c10 = 0, 0, 0, 0, 0         
+money =     int(input("교환할 돈은 얼마야?"))   
+c500 =  money //500     
+money %= 500
+
+c100 = money // 100
+money %= 100        
+
+c50 = money // 50
+money %= 50
+
+c10 = money // 10
+money %= 10 
+
+print("\n 500원짜리 ==> %d개" % c500)
+print(" 100원짜리 ==> %d개" % c100)
+print(" 50원짜리 ==> %d개" % c50)    
+print(" 10원짜리 ==> %d개" % c10)
+print(" 바꾸지 못한 돈 ==> %d원 \n" % money)'''
+moneyz, c10000, c5000, c1000 = 0, 0, 0, 0
+moneyz = int(input("교환할 돈은 얼마야?"))
+c10000 = moneyz // 10000
+moneyz %= 10000
+
+c5000 = moneyz // 5000
+moneyz %= 5000   
+
+c1000 = moneyz // 1000
+moneyz %= 1000
+
+print("\n 10000원짜리 ==> %d개" % c10000)
+print(" 5000원짜리 ==> %d개" % c5000)   
+print(" 1000원짜리 ==> %d개" % c1000)
+print(" 바꾸지 못한 돈 ==> %d원 \n" % moneyz)
+a = int(input("정수를 입력하세요 : "))
+
+if a % 2 == 0 :
+    print("짝수네?ㅋㅋ")
+else :
+    print("홀수네?ㅋㅋ")
+
+print("프로그램 끝")
+
+b = 75
+
+if b> 50:
+    if b < 100:
+        print("50보다 크고 100보다 작네?ㅋㅋ")
+    else : 
+        print("100보다 크네?ㅋㅋ")
+
+else :
+    print("50보다 작네?ㅋㅋ")
+
+score = int(input("점수를 입력하세요 : "))
+
+if score >= 90:
+    print("A")
+else :
+    if score >= 80:
+        print("B")
+    else :
+        if score >= 70:
+            print("C")
+        else :
+            if score >= 60:
+                print("D")
+            else :
+                print("F")
+
+print("학점입니다. ^^^")
