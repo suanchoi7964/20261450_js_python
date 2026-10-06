@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>지도</title>
+</head>
+<body>
+<h1><button class = "mytestbtn"><a href="https://map.naver.com/p?c=15.00,0,0,0,dh" target="_blank">네이버 지도 열기</button>
+</a>
+<h1><button class = "mytestbtn"><a href="https://map.kakao.com/" target="_blank">카카오 지도 열기</button>
+</a>
+</h1>
+
+<p id="demo"></p>
+
+<script>
+let text = "";
+
+for (let i = 10; i >= 1; i --) {
+  if (i ===3){continue;}
+  text += i*1 + "<br>";
+
+}
+
+
+document.getElementById("demo").innerHTML = text;
+</script>
+
+
+
+</body>
+</html>
