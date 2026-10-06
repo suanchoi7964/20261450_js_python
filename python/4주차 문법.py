@@ -52,7 +52,7 @@ print(" 100원짜리 ==> %d개" % c100)
 print(" 50원짜리 ==> %d개" % c50)    
 print(" 10원짜리 ==> %d개" % c10)
 print(" 바꾸지 못한 돈 ==> %d원 \n" % money)'''
-moneyz, c10000, c5000, c1000 = 0, 0, 0, 0
+'''moneyz, c10000, c5000, c1000 = 0, 0, 0, 0
 moneyz = int(input("교환할 돈은 얼마야?"))
 c10000 = moneyz // 10000
 moneyz %= 10000
@@ -85,22 +85,35 @@ if b> 50:
         print("100보다 크네?ㅋㅋ")
 
 else :
-    print("50보다 작네?ㅋㅋ")
+    print("50보다 작네?ㅋㅋ")'''
 
-score = int(input("점수를 입력하세요 : "))
+'''score = int(input("점수를 입력하세요 : "))
 
-if score >= 90:
-    print("A")
+if score >= 95:
+    print("A+")
 else :
-    if score >= 80:
-        print("B")
+    if score >= 90:
+        print("A0")
     else :
-        if score >= 70:
-            print("C")
+        if score >= 85:
+            print("B+")
         else :
-            if score >= 60:
-                print("D")
+            if score >= 80:
+                print("B0")
             else :
-                print("F")
+                if score >= 75:
+                    print("C+")
+                else :
+                    if score >= 70:
+                        print("C0")
+                    else :
+                        if score >= 65:
+                            print("D+")
+                        else :
+                            if score >= 60:
+                                print("D0")
+                            else :
+                                print("F")
 
-print("학점입니다. ^^^")
+print("학점입니다. ^^^")'''
+
